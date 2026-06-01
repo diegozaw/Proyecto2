@@ -1,0 +1,161 @@
+PREGUNTAS FRECUENTES DEL SISTEMA HR SAAS
+
+1. ¿Qué es el sistema HR SaaS?
+
+El sistema HR SaaS es una plataforma diseñada para gestionar procesos de recursos humanos de manera centralizada. Permite administrar empleados, licencias, vacaciones, nómina, evaluaciones de desempeño y documentación interna. El objetivo es simplificar las tareas administrativas, mejorar la productividad y facilitar el acceso a la información por parte de empleados y supervisores.
+
+2. ¿Cómo accedo al sistema?
+
+Los usuarios pueden acceder al sistema mediante un navegador web utilizando las credenciales proporcionadas por el administrador. Es necesario ingresar correo electrónico corporativo y contraseña. Por razones de seguridad, se recomienda utilizar contraseñas robustas y no compartir las credenciales con terceros.
+
+3. ¿Qué hago si olvidé mi contraseña?
+
+Si olvidaste tu contraseña, puedes utilizar la opción "Recuperar contraseña" disponible en la pantalla de inicio de sesión. El sistema enviará un correo electrónico con instrucciones para restablecerla. Si no recibes el correo dentro de unos minutos, verifica la carpeta de spam o contacta al equipo de soporte.
+
+4. ¿Cómo actualizo mis datos personales?
+
+Los empleados pueden modificar información personal desde la sección "Mi Perfil". Allí es posible actualizar dirección, teléfono de contacto y datos de emergencia. Algunos cambios pueden requerir validación por parte del departamento de Recursos Humanos antes de ser aplicados definitivamente.
+
+5. ¿Cómo solicito vacaciones?
+
+Para solicitar vacaciones, ingresa al módulo de ausencias y selecciona la opción correspondiente. Debes indicar la fecha de inicio y finalización del período solicitado. Una vez enviada, la solicitud será evaluada por el supervisor responsable. El empleado recibirá una notificación cuando la solicitud sea aprobada o rechazada.
+
+6. ¿Cómo consulto mi saldo de vacaciones?
+
+El saldo de vacaciones disponible puede consultarse en el módulo de ausencias. El sistema muestra los días acumulados, utilizados y pendientes. La información se actualiza automáticamente luego de cada aprobación o modificación realizada por Recursos Humanos.
+
+7. ¿Qué sucede si mi solicitud de vacaciones es rechazada?
+
+Si una solicitud es rechazada, el sistema notificará al empleado indicando el motivo proporcionado por el supervisor. El empleado podrá realizar una nueva solicitud seleccionando fechas alternativas que resulten compatibles con las necesidades operativas del área.
+
+8. ¿Cómo solicito una licencia médica?
+
+Las licencias médicas deben registrarse desde el módulo de ausencias. El empleado debe completar los datos requeridos y adjuntar la documentación médica correspondiente. Recursos Humanos revisará la información y confirmará la aprobación o solicitará información adicional si fuera necesario.
+
+9. ¿Cómo registro horas trabajadas?
+
+Las horas trabajadas pueden registrarse mediante el módulo de control horario. Los empleados deben marcar su ingreso y salida diariamente. El sistema almacena los registros y genera reportes que pueden ser utilizados para el cálculo de horas extras y asistencia.
+
+10. ¿Qué ocurre si olvidé registrar mi horario?
+
+Si un empleado olvida registrar su horario, puede generar una solicitud de corrección desde el sistema. El supervisor correspondiente revisará la solicitud y podrá aprobar la modificación para mantener la información actualizada y precisa.
+
+11. ¿Cómo consulto mis recibos de sueldo?
+
+Los recibos de sueldo se encuentran disponibles en el portal del empleado. Cada usuario puede visualizar y descargar los documentos en formato PDF. Los recibos permanecen almacenados para futuras consultas y auditorías internas.
+
+12. ¿Cómo funcionan las horas extras?
+
+Las horas extras se calculan a partir de los registros de asistencia y según las políticas definidas por la empresa. Los supervisores pueden revisar y aprobar las horas registradas antes de que sean procesadas para su liquidación correspondiente.
+
+13. ¿Cómo solicito trabajo remoto?
+
+Los empleados pueden solicitar jornadas de trabajo remoto utilizando el módulo de solicitudes especiales. El supervisor evaluará la solicitud considerando las responsabilidades del puesto y las políticas vigentes de la organización.
+
+14. ¿Qué políticas aplican al trabajo remoto?
+
+Las políticas de trabajo remoto establecen requisitos relacionados con disponibilidad, cumplimiento de horarios, protección de datos y uso adecuado de herramientas corporativas. Los empleados deben garantizar condiciones adecuadas para desempeñar sus tareas de manera eficiente y segura.
+
+15. ¿Cómo veo mis evaluaciones de desempeño?
+
+Las evaluaciones de desempeño se encuentran disponibles en el módulo de desempeño. Los empleados pueden consultar objetivos, comentarios del supervisor y resultados obtenidos durante cada período de evaluación.
+
+16. ¿Cómo se gestionan los objetivos individuales?
+
+Los objetivos individuales son definidos conjuntamente entre empleados y supervisores. El sistema permite registrar metas, realizar seguimientos periódicos y medir el nivel de cumplimiento alcanzado durante el ciclo de evaluación.
+
+17. ¿Qué es el organigrama corporativo?
+
+El organigrama corporativo muestra la estructura organizacional de la empresa. Los empleados pueden visualizar áreas, responsables, equipos y líneas de reporte, facilitando la comunicación y comprensión de la estructura interna.
+
+18. ¿Cómo solicito capacitación?
+
+Las solicitudes de capacitación pueden realizarse desde el módulo de aprendizaje. Los empleados pueden seleccionar cursos disponibles o proponer nuevas capacitaciones que contribuyan a su desarrollo profesional.
+
+19. ¿Cómo accedo a los cursos disponibles?
+
+El catálogo de cursos se encuentra en el módulo de aprendizaje. Allí se detallan los contenidos, fechas, modalidad de cursado y requisitos necesarios para participar en cada actividad formativa.
+
+20. ¿Cómo se administran los beneficios corporativos?
+
+Los beneficios corporativos son gestionados desde un módulo específico donde los empleados pueden consultar programas disponibles, requisitos de elegibilidad y fechas de vigencia. Algunos beneficios requieren inscripción previa.
+
+21. ¿Qué tipos de notificaciones envía el sistema?
+
+El sistema envía notificaciones relacionadas con aprobaciones, rechazos, vencimientos, evaluaciones, capacitaciones y actualizaciones importantes. Las notificaciones pueden recibirse tanto dentro de la plataforma como por correo electrónico.
+
+22. ¿Cómo reporto un problema técnico?
+
+Los problemas técnicos deben reportarse mediante el módulo de soporte. Es recomendable incluir una descripción detallada del inconveniente, capturas de pantalla y los pasos realizados previamente para facilitar el diagnóstico.
+
+23. ¿Cómo funciona la gestión documental?
+
+La gestión documental permite almacenar y consultar documentos relacionados con empleados, contratos, certificaciones y políticas internas. El acceso a cada documento depende de los permisos asignados a cada usuario.
+
+24. ¿Quién puede ver información confidencial?
+
+La información confidencial sólo puede ser visualizada por usuarios autorizados según su rol. El sistema aplica controles de acceso para proteger datos sensibles y cumplir con los requisitos de seguridad y privacidad.
+
+25. ¿Cómo se gestionan los permisos de usuario?
+
+Los permisos son administrados por usuarios con privilegios de administración. Cada rol posee capacidades específicas que determinan qué módulos pueden visualizarse y qué acciones pueden ejecutarse dentro de la plataforma.
+
+26. ¿Qué es una auditoría de actividad?
+
+La auditoría de actividad registra acciones realizadas por los usuarios dentro del sistema. Esto incluye inicios de sesión, modificaciones de datos, aprobaciones y otras operaciones relevantes para fines de control y cumplimiento.
+
+27. ¿Cómo funciona el proceso de onboarding?
+
+El onboarding permite incorporar nuevos empleados mediante tareas automatizadas. El sistema puede asignar documentación, capacitaciones iniciales, accesos y actividades obligatorias para facilitar la integración del colaborador.
+
+28. ¿Cómo funciona el proceso de offboarding?
+
+El offboarding gestiona la salida de empleados de la organización. Incluye devolución de activos, desactivación de accesos, documentación administrativa y seguimiento de actividades pendientes.
+
+29. ¿Qué medidas de seguridad utiliza la plataforma?
+
+La plataforma utiliza autenticación, control de accesos, registros de auditoría y mecanismos de protección de datos. Estas medidas buscan garantizar la confidencialidad, integridad y disponibilidad de la información almacenada.
+
+30. ¿Cómo se protegen los datos personales?
+
+Los datos personales son tratados de acuerdo con las políticas de privacidad vigentes. El acceso se limita a personal autorizado y se implementan medidas de seguridad destinadas a prevenir accesos no autorizados.
+
+31. ¿Cómo consultar información de un empleado?
+
+Los supervisores y usuarios autorizados pueden consultar información laboral desde el módulo de empleados. La información disponible depende de los permisos asignados y las políticas internas de la organización.
+
+32. ¿Qué reportes genera el sistema?
+
+El sistema genera reportes de asistencia, ausencias, desempeño, capacitación, nómina y utilización de beneficios. Los reportes pueden exportarse en diferentes formatos para análisis y seguimiento.
+
+33. ¿Cómo se gestionan las aprobaciones?
+
+Las aprobaciones siguen flujos configurables que pueden involucrar uno o varios responsables. El sistema registra cada decisión para mantener trazabilidad y facilitar auditorías futuras.
+
+34. ¿Qué hacer si encuentro información incorrecta?
+
+Si detectas información incorrecta, debes informar la situación mediante el sistema o contactar a Recursos Humanos. La corrección será evaluada y procesada según los procedimientos establecidos.
+
+35. ¿Cómo contactar al soporte?
+
+El soporte puede contactarse a través del portal de ayuda o mediante los canales oficiales definidos por la organización. Se recomienda proporcionar información detallada para acelerar la resolución de incidencias.
+
+36. ¿Cómo se administran las ausencias?
+
+Las ausencias se gestionan desde un módulo centralizado que permite registrar vacaciones, licencias médicas, permisos especiales y otras situaciones. Los supervisores pueden aprobar o rechazar solicitudes según las políticas vigentes.
+
+37. ¿Cómo funcionan las políticas corporativas?
+
+Las políticas corporativas establecen normas y procedimientos que deben seguir todos los empleados. Estas políticas están disponibles dentro de la plataforma para consulta permanente.
+
+38. ¿Qué sucede cuando una política es actualizada?
+
+Cuando una política es modificada, el sistema puede enviar notificaciones a los usuarios afectados. En algunos casos se solicita una confirmación de lectura para asegurar que los cambios fueron comunicados correctamente.
+
+39. ¿Cómo acceder desde dispositivos móviles?
+
+La plataforma puede utilizarse desde dispositivos móviles compatibles mediante navegador o aplicación oficial. Algunas funcionalidades pueden variar según el tipo de dispositivo utilizado.
+
+40. ¿Qué beneficios aporta el sistema HR SaaS?
+
+El sistema centraliza procesos de recursos humanos, reduce tareas manuales, mejora la disponibilidad de información, facilita el cumplimiento normativo y optimiza la experiencia tanto de empleados como de supervisores.

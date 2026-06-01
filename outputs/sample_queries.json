@@ -1,0 +1,29 @@
+[
+{
+  "user_question": "¿Cómo solicito vacaciones?",
+  "system_answer": "Para solicitar vacaciones, debes ingresar al módulo de ausencias y seleccionar la opción correspondiente. Debes indicar la fecha de inicio y finalización del período solicitado. Una vez enviada, la solicitud será evaluada por el supervisor responsable. El empleado recibirá una notificación cuando la solicitud sea aprobada o rechazada.",
+  "chunks_related": [
+    "mergencia. Algunos cambios pueden requerir validación por parte del departamento de Recursos Humanos antes de ser aplicados definitivamente.\n\n5. ¿Cómo solicito vacaciones?\n\nPara solicitar vacaciones, ingresa al módulo de ausencias y selecciona la opción correspondiente. Debes indicar la fecha de inicio y finalización del período solicitado. Una vez enviada, la solicitud será evaluada por el supervisor responsable. El empleado recibirá una notificación cuando la solicitud sea aprobada o rechazada",
+    "ación cuando la solicitud sea aprobada o rechazada.\n\n6. ¿Cómo consulto mi saldo de vacaciones?\n\nEl saldo de vacaciones disponible puede consultarse en el módulo de ausencias. El sistema muestra los días acumulados, utilizados y pendientes. La información se actualiza automáticamente luego de cada aprobación o modificación realizada por Recursos Humanos.\n\n7. ¿Qué sucede si mi solicitud de vacaciones es rechazada?\n\nSi una solicitud es rechazada, el sistema notificará al empleado indicando el motiv",
+    "vés del portal de ayuda o mediante los canales oficiales definidos por la organización. Se recomienda proporcionar información detallada para acelerar la resolución de incidencias.\n\n36. ¿Cómo se administran las ausencias?\n\nLas ausencias se gestionan desde un módulo centralizado que permite registrar vacaciones, licencias médicas, permisos especiales y otras situaciones. Los supervisores pueden aprobar o rechazar solicitudes según las políticas vigentes.\n\n37. ¿Cómo funcionan las políticas corpora"
+  ]
+},
+{
+  "user_question": "¿Cómo recupero mi contraseña?",
+  "system_answer": "Para recuperar tu contraseña, utiliza la opción \"Recuperar contraseña\" disponible en la pantalla de inicio de sesión. El sistema enviará un correo electrónico con instrucciones para restablecerla. Si no recibes el correo dentro de unos minutos, verifica la carpeta de spam o contacta al equipo de soporte.",
+  "chunks_related": [
+    "uperar contraseña\" disponible en la pantalla de inicio de sesión. El sistema enviará un correo electrónico con instrucciones para restablecerla. Si no recibes el correo dentro de unos minutos, verifica la carpeta de spam o contacta al equipo de soporte.\n\n4. ¿Cómo actualizo mis datos personales?\n\nLos empleados pueden modificar información personal desde la sección \"Mi Perfil\". Allí es posible actualizar dirección, teléfono de contacto y datos de emergencia. Algunos cambios pueden requerir validac",
+    "visores.\n\n2. ¿Cómo accedo al sistema?\n\nLos usuarios pueden acceder al sistema mediante un navegador web utilizando las credenciales proporcionadas por el administrador. Es necesario ingresar correo electrónico corporativo y contraseña. Por razones de seguridad, se recomienda utilizar contraseñas robustas y no compartir las credenciales con terceros.\n\n3. ¿Qué hago si olvidé mi contraseña?\n\nSi olvidaste tu contraseña, puedes utilizar la opción \"Recuperar contraseña\" disponible en la pantalla de in",
+    "rar mi horario?\n\nSi un empleado olvida registrar su horario, puede generar una solicitud de corrección desde el sistema. El supervisor correspondiente revisará la solicitud y podrá aprobar la modificación para mantener la información actualizada y precisa.\n\n11. ¿Cómo consulto mis recibos de sueldo?\n\nLos recibos de sueldo se encuentran disponibles en el portal del empleado. Cada usuario puede visualizar y descargar los documentos en formato PDF. Los recibos permanecen almacenados para futuras con"
+  ]
+},
+{
+  "user_question": "¿Cómo consulto mi saldo de vacaciones?",
+  "system_answer": "Puedes consultar tu saldo de vacaciones en el módulo de ausencias. El sistema muestra los días acumulados, utilizados y pendientes, y la información se actualiza automáticamente luego de cada aprobación o modificación realizada por Recursos Humanos.",
+  "chunks_related": [
+    "ación cuando la solicitud sea aprobada o rechazada.\n\n6. ¿Cómo consulto mi saldo de vacaciones?\n\nEl saldo de vacaciones disponible puede consultarse en el módulo de ausencias. El sistema muestra los días acumulados, utilizados y pendientes. La información se actualiza automáticamente luego de cada aprobación o modificación realizada por Recursos Humanos.\n\n7. ¿Qué sucede si mi solicitud de vacaciones es rechazada?\n\nSi una solicitud es rechazada, el sistema notificará al empleado indicando el motiv",
+    "mergencia. Algunos cambios pueden requerir validación por parte del departamento de Recursos Humanos antes de ser aplicados definitivamente.\n\n5. ¿Cómo solicito vacaciones?\n\nPara solicitar vacaciones, ingresa al módulo de ausencias y selecciona la opción correspondiente. Debes indicar la fecha de inicio y finalización del período solicitado. Una vez enviada, la solicitud será evaluada por el supervisor responsable. El empleado recibirá una notificación cuando la solicitud sea aprobada o rechazada",
+    "rar mi horario?\n\nSi un empleado olvida registrar su horario, puede generar una solicitud de corrección desde el sistema. El supervisor correspondiente revisará la solicitud y podrá aprobar la modificación para mantener la información actualizada y precisa.\n\n11. ¿Cómo consulto mis recibos de sueldo?\n\nLos recibos de sueldo se encuentran disponibles en el portal del empleado. Cada usuario puede visualizar y descargar los documentos en formato PDF. Los recibos permanecen almacenados para futuras con"
+  ]
+}
+]
